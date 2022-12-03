@@ -1,20 +1,20 @@
 # some information about you
-name: "John Doe"
-nickname: "John"
+name: "Ryan Wilson"
+nickname: "Ryan"
 # greeting message before your name. it will default to "Hi! I am" if not provided
 greeting: "Hi, I am"
-image: "images/author/john.png"
+image: "images/author/rjw_avatar.png"
 # give your some contact information. they will be used in the footer
 contactInfo:
-  email: "johndoe@example.com"
-  phone: "+0123456789"
-  github: johndoe
-  linkedin: johndoe
+  email: "wilson.ryan.jay@gmail.com"
+  phone: "414.828.9205"
+  github: rjwdata
+  linkedin: rjwdata
 
 # some summary about what you do
 summary:
-  - I am a Developer
-  - I am a Devops
-  - I love servers
-  - I work on open-source projects
-  - I love to work with some fun projects
+  - I am a data scientist
+  - I am a data analyst
+  - I am a problem solver
+  - I am a former educator
+  - I make numbers talk

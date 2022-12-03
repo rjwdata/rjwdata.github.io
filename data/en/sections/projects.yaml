@@ -3,7 +3,7 @@ section:
   name: Projects
   id: projects
   enable: true
-  weight: 5
+  weight: 6
   showOnNavbar: true
   # Can optionally hide the title in sections
   # hideTitle: true
@@ -21,44 +21,37 @@ buttons:
 
 # your projects
 projects:
-- name: Kubernetes
-  logo: /images/sections/projects/kubernetes.png
+- name: Palmer Penguins Pipeline
+  logo: /images/sections/projects/p_penguins.png
   role: Contributor
-  timeline: "March 2018 - Present"
+  timeline: "August 2022"
   repo: https://github.com/kubernetes/kubernetes # If your project is a public repo on GitHub, then provide this link. it will show star count.
   #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
-  summary: Production-Grade Container Scheduling and Management.
-  tags: ["professional", "kubernetes", "cloud"]
+  summary: Project to understand creating pipelines in SciKit_Learn.
+  tags: ["personal", "machine-learning"]
 
-- name: Tensorflow
-  logo: /images/sections/projects/tensorflow.png
-  role: Developer
-  timeline: "Jun 2018 - Present"
-  repo: https://github.com/tensorflow/tensorflow
-  #url: ""
-  summary: An Open Source Machine Learning Framework for Everyone.
-  tags: ["professional", "machine-learning"]
+- name: Visualization
+  logo: /images/sections/projects/tableau.png
+  role: Creater
+  timeline: "Sept 2017 - Aug - 2018 "
+  #repo: https://public.tableau.com/shared/KZQMH87BS?:display_count=n&:origin=viz_share_link
+  url: "https://public.tableau.com/views/state_report_cards/Story1?:language=en-US&:display_count=n&:origin=viz_share_link"
+  summary: Summary of Accountability rankings for educational leaders to be used with stakeholders.
+  tags: ["professional", "visualization"]
 
-- name: A sample academic paper
-  role: Team Lead
-  timeline: "Jan 2017 - Nov 2017"
-  url: "https://www.example.com"
-  summary: Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente eius reprehenderit animi suscipit autem eligendi esse amet aliquid error eum. Accusantium distinctio soluta aliquid quas placeat modi suscipit eligendi nisi.
-  tags: ["academic","iot"]
+- name: Advanced Analytics, Table for 1; Applying high level analytics in isolation
+  logo: /images/sections/sdp/sdp.jpg
+  role: Researcher
+  timeline: "Oct 2016 - Jul 2017"
+  url: "files/rjw_capstone_final_draft.pdf"
+  summary: Strategic Data Poject Capstone project outlining the process of creating an predictive analytic pipeline in rural k12 school district
+  tags: ["academic","predictive analytics"]
 
-- name: Nocode
-  logo: /images/sections/projects/no-code.png
+- name: Reporting/Visualization
+  logo: /images/sections/projects/tableau.png
   role: Nothing
   timeline: "Oct 2019 - Dec 2019"
-  repo: https://github.com/kelseyhightower/nocode
-  #url: ""
-  summary: The best way to write secure and reliable applications. Write nothing; deploy nowhere.
-  tags: ["hobby", "fun"]
-
-- name: Toha
-  logo: /images/sections/projects/toha.png
-  role: Owner
-  timeline: "Jun 2019 - Present"
-  repo: https://github.com/hossainemruz/toha
-  summary: A Hugo theme for personal portfolio.
-  tags: ["hobby","hugo","theme","professional"]
+  #repo:
+  url: "https://public.tableau.com/views/OECDTfSReport/Story1?:language=en-US&:display_count=n&:origin=viz_share_link"
+  summary: Longitudinal report of OECD testing
+  tags: ["professional", "visualization", "reporting"]

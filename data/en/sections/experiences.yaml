@@ -3,7 +3,7 @@ section:
   name: Experiences
   id: experiences
   enable: true
-  weight: 3
+  weight: 5
   showOnNavbar: true
   # Can optionally hide the title in sections
   # hideTitle: true 
@@ -11,54 +11,77 @@ section:
 # Your experiences
 experiences:
 - company:
-    name: Example Co.
-    url: "https://www.example.com"
-    location: Dhaka Branch
+    name: Frontline Education
+    url: "https://www.frontlineeducation.com/"
+    location: Remote
     # company overview
-    overview: Example Co. is a widely recognized company for cloud-native development. It builds tools for Kubernetes.
+    overview: Solutions for K-12 human capital, business operations, and student management.
   positions:
-  - designation: Senior Software Engineer
-    start: Nov 2019
+  - designation: Technical Service Analyst
+    start: Aug 2019
     # don't provide end date if you are currently working there. It will be replaced by "Present"
     # end: Dec 2020
     # give some points about what was your responsibilities at the company.
     responsibilities:
-    - Design and develop XYZ tool for ABC task
-    - Design, develop and manage disaster recovery tool [Xtool](https://www.example.com) that backup Kubernetes volumes, databases, and cluster's resource definition.
-    - Lead backend team.
-
-  - designation: Junior Software Engineer
-    start: Nov 2017
-    end: Oct 2019
-    responsibilities:
-    - Implement and test xyz feature for abc tool.
-    - Support client for abc tool.
-    - Learn k,d,w technology for xyz.
+    - Consult with clients on data integration needs to create customize solutions to client specification
+    - Utilize SQL server to extract and adjust data queries to meet client needs
+    - Creation of internal and external documentation for complex issues and technical services
 
 - company:
-    name: PreExample Co.
-    url: "https://www.example.com"
-    location: Nowhere
-    overview: PreExample Co. is a gateway company to enter into Example co. So, nothing special here.
+    name: Center for Education Policy Research at Harvard University
+    url: "https://sdp.cepr.harvard.edu/home"
+    location: Fellowship
+    # company overview
+    overview: SDP brings together education data leaders to advance critical projects.  Together, these leaders transform the use of data in education.
   positions:
-  - designation: Software Engineer
-    start: March 2016
-    end: May 2017
+  - designation: Agency Fellow - Cohort 7
+    start: Aug 2015
+    end: Jul 2017
+    # don't provide end date if you are currently working there. It will be replaced by "Present"
+    # end: Dec 2020
+    # give some points about what was your responsibilities at the company.
     responsibilities:
-    - Write lots of example codes.
-    - Read lots of examples.
-    - See lots of example videos.
+    - Participated in extensive training in measurement and analysis, leadership and change management, and education policy
+    - Exposed to rigorous and timely research in education reform and a portfolio of resources to support analytic skill-building
+    - Creation of a capstone project in collaboration with leading faculty from Harvard
 
 - company:
-    name: Intern Counting Company (ICC).
-    url: "https://www.example.com"
-    location: Intern Land
-    overview: Intern counting Company (ICC) is responsible for counting worldwide intern Engineers.
+    name: Kettle Moraine School District
+    url: "https://www.kmsd.edu"
+    location: Wales, WI
+    overview: Top performing K12 school district in the state of Wisconsin
   positions:
-  - designation: Intern
-    start: Jun 2015
-    end: Jan 2016
+  - designation: Director of Data and Assessment
+    start: Sept 2014
+    end: Aug 2019
     responsibilities:
-    - Count lost of interns.
-    - Count more interns.
-    - Count me as an intern.
+    - Developed and implemented a predictive model of student achievement
+    - Collected, analyzed, and reported out organizational data to relevant stakeholders
+    - Provided professional development in the areas of data and assessment literacy to district administration
+    - Designed and deployed a customer satisfaction survey process of all district stakeholders
+
+- company:
+    name: West Bend School Join School District
+    url: "https://www.west-bend.k12.wi.us"
+    location: West Bend, WI
+  positions:
+  - designation: Director of Data and Teacher Evaluation
+    start: Jul 2009
+    end: Aug 2014
+    responsibilities:
+    - Prepared and reported on district Leading Indicators of Performance to district administration
+    - Developed and implemented a set of interactive district and school dashboards helping to change policy to reduce class failures by up to 25%.
+    - Designed and deployed a customer satisfaction survey process of all district stakeholders
+
+- company:
+    name: School District of Grafron
+    url: "https://www.grafton.k12.wi.us"
+    location: Grafton, WI
+  positions:
+  - designation: 9-12 Science Teacher
+    start: Aug 2006
+    end: Jun 2009
+    responsibilities:
+    - Utilized student learning data to plan instruction to optimize student achievement
+    - Designed, implemented and evaluated a multi - sport strength and conditioning program
+    - Created an adaptive individualize weight lifting program using current data to predict future sets, reps, and weights
