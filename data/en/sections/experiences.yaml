@@ -17,15 +17,16 @@ experiences:
     # company overview
     overview: Solutions for K-12 human capital, business operations, and student management.
   positions:
-  - designation: Technical Service Analyst
+  - designation: Analytics Advisor
     start: Aug 2019
     # don't provide end date if you are currently working there. It will be replaced by "Present"
     # end: Dec 2020
     # give some points about what was your responsibilities at the company.
     responsibilities:
-    - Consult with clients on data integration needs to create customize solutions to client specification
-    - Utilize SQL server to extract and adjust data queries to meet client needs
-    - Creation of internal and external documentation for complex issues and technical services
+    - Leveraged customer data to create customized dashboards and analytic reports enhancing client engagement
+    - Identified trends and opportunities in the market space leading to enhancement and expansion of an analytic portfolio
+    - Conceptualized the voice of the customer by identifying data sources, data structures and analytical methods needed to deliver customized solutions 
+    - Contributed to documenting internal and external processes leading to improved effectiveness, efficiency, and scalability of the product
 
 - company:
     name: Center for Education Policy Research at Harvard University
@@ -55,10 +56,10 @@ experiences:
     start: Sept 2014
     end: Aug 2019
     responsibilities:
-    - Developed and implemented a predictive model of student achievement
-    - Collected, analyzed, and reported out organizational data to relevant stakeholders
-    - Provided professional development in the areas of data and assessment literacy to district administration
-    - Designed and deployed a customer satisfaction survey process of all district stakeholders
+    - Created a program efficacy model measuring the outcomes of organizational initiatives utilizing a data based decision framework 
+    - Deployed machine learning techniques to identify leading indicators of critical organizational outcomes
+    - Managed the reporting and statistical analysis of student outcomes leading to improved student outcomes and policy changes
+    - Provided professional development in the areas of data and assessment literacy to district administration and other key stakeholders
 
 - company:
     name: West Bend School Join School District
