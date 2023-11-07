@@ -12,31 +12,46 @@ section:
 degrees:
 - name: Masters in Information and Data Science
   icon: fa-microscope
-  timeframe: 2021-Present
+  timeframe: January 2021 - August 2023
   institution:
     name: Univerisity of California, Berkeley
     url: "#"
   grade: #(optional)
     scale: CGPA
-    achieved: 3.6
-    outOf: 4
+    achieved: 3.777
+    outOf: 4.000
   takenCourses: #(optional)
     # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
     showGrades: true
     collapseAfter: 3
     courses:
-    - name: Fundamentals of Data Engineering
+    - name: Data Science 210. Capstone
+      achieved: 4.0
+      outOf: 4.0
+    - name: Data Science 251. Deep Learning at the Edge
+      achieved: 4.0
+      outOf: 4.0
+    - name: Data Science 241. Experiments and Causal Inference 
+      achieved: 4.0
+      outOf: 4.0
+    - name: Data Science 261. Machine Learning at Scale 
       achieved: 4.0
       outOf: 4
-    - name: Applied Machine Learning
+    - name: Data Science 207. Applied Machine Learning
       achieved: 4.0
-      outOf: 4
-    - name: Machine Learning at Scale
+      outOf: 4.0
+    - name: Data Science 205. Fundamentals of Data Engineering 
       achieved: 4.0
-      outOf: 4
-    - name: Research Design and Applications for Data and Analysis
+      outOf: 4.0
+    - name: Data Science 203. Statistics for Data Science
+      achieved: 3.0
+      outOf: 4.0
+    - name: Data Science 201. Research Design and Applications for Data and Analysis 
       achieved: 4.0
-      outOf: 4
+      outOf: 4.0
+    - name: Data Science 200. Introduction to Data Science Programming 
+      achieved: 3.0
+      outOf: 4.0
   #publications: #(optional)
   #- title: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
   #  url: "#"
