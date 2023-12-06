@@ -43,7 +43,7 @@ socialLinks:
 # For example, you can put link for your resume.
 resourceLinks:
 - title: "My Resume"
-  url: "files/rjw_ds_resume_05_25_2022.pdf"
+  url: "files/resume.pdf"
 
 # Show your badges
 # You can show your verifiable certificates from https://www.credly.com.
@@ -67,17 +67,17 @@ badges:
 - type: soft-skill-indicator
   name: Leadership
   percentage: 85
-  color: blue
+  color: '#70C19A'
 
 - type: soft-skill-indicator
   name: Team Work
   percentage: 90
-  color: yellow
+  color: '#939393'
 
 - type: soft-skill-indicator
   name: Hard Working
   percentage: 85
-  color: orange
+  color: '#1cacd7'
 
 # you can also provide color code instead of the color name
 # - type: soft-skill-indicator
