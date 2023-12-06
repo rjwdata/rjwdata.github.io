@@ -41,7 +41,7 @@ projects:
 
 - name: Visualization
   logo: /images/sections/projects/tableau.png
-  role: Creater
+  role: Creator
   timeline: "Sept 2017 - Aug - 2018 "
   #repo: https://public.tableau.com/shared/KZQMH87BS?:display_count=n&:origin=viz_share_link
   url: "https://public.tableau.com/views/state_report_cards/Story1?:language=en-US&:display_count=n&:origin=viz_share_link"
@@ -58,7 +58,7 @@ projects:
 
 - name: Reporting/Visualization
   logo: /images/sections/projects/tableau.png
-  role: Nothing
+  role: Creator
   timeline: "Oct 2019 - Dec 2019"
   #repo:
   url: "https://public.tableau.com/views/OECDTfSReport/Story1?:language=en-US&:display_count=n&:origin=viz_share_link"
