@@ -11,23 +11,24 @@ section:
 # Your Skills.
 # Give a summary of you each skill in the summary section.
 skills:
-- name: Python (pandas, numbpy, sciKit-learn, seaboarn)
+- name: Python (pandas, NumPy, scikit-learn, seaborn)
   logo: /images/sections/skills/python.png
-  summary: "Capapble of peforming of machine learning pipeline end to end"
+  summary: "Capable of building machine learning pipelines end to end."
   url: "https://www.python.org/"
 
 - name: R (tidyverse, caret, parsnip, shiny)
   logo: /images/sections/skills/r.png
-  summary: "Using as the main language for professional development. Capable of writing scalable, testable, and maintainable program."
-  url: "https://golang.org/"
+  summary: "Using as the main language for professional development. Capable of writing scalable, testable, and maintainable programs."
+  url: "https://www.r-project.org/"
 
 - name: Tableau
   logo: /images/sections/skills/tableau.png
-  summary: "Worked with most of the major clouds such as GCP, AWS, Azure etc."
+  summary: "Build interactive dashboards and data stories for education leaders and stakeholders, published on Tableau Public."
+  url: "https://www.tableau.com/"
 
 - name: SQL
   logo: /images/sections/skills/Postgresql_elephant.png
-  summary: "Proficient in querying against the database.  Able to produce prototype views based on user requirements."
+  summary: "Proficient in querying against the database. Able to produce prototype views based on user requirements."
   url: "https://www.postgresql.org/"
 
 - name: Git
@@ -37,5 +38,5 @@ skills:
 
 - name: GCP
   logo: /images/sections/skills/gcp.png
-  summary: "General all purpose use in my course and hobby projects"
-  url: "https://cloud.google.com/"
+  summary: "General-purpose use in my coursework and hobby projects."
+  url: "https://cloud.google.com/"

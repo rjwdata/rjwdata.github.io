@@ -14,7 +14,7 @@ degrees:
   icon: fa-microscope
   timeframe: January 2021 - August 2023
   institution:
-    name: Univerisity of California, Berkeley
+    name: University of California, Berkeley
     url: "#"
   grade: #(optional)
     scale: CGPA
