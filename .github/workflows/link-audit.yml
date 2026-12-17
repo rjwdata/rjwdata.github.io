@@ -1,0 +1,16 @@
+name: Link audit (temporary)
+on:
+  push:
+    branches: [claude/link-audit]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Check links
+      run: |
+        UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+        while read -r u; do
+          r=$(curl -sS -L -o /dev/null -A "$UA" -m 25 -w "%{http_code} %{url_effective}" "$u" 2>&1 | tail -1)
+          echo "RESULT $r <- $u"
+        done < .github/link-audit-urls.txt
