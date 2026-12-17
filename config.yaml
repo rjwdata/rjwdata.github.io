@@ -4,15 +4,16 @@ languageCode: en-us
 title: "RJW Data Science Portfolio"
 theme: "toha"
 
+# Only the one-page portfolio is published. The theme's blog, notes, search,
+# tag and category pages are turned off; remove a kind here to bring one back.
+disableKinds: ["page", "section", "taxonomy", "term"]
+
 # Manage languages
 # For any more details, you can check the official documentation: https://gohugo.io/content-management/multilingual/
 languages:
   en:
     languageName: English
     weight: 1
-  bn:
-    languageName: বাংলা
-    weight: 3
 
 # Force a locale to be use, really useful to develop the application ! Should be commented in production, the "weight" should rocks.
 # DefaultContentLanguage: bn
@@ -190,4 +191,4 @@ params:
 
     # Show/hide disclaimer notice in the footer. Default is "false".
     disclaimer:
-      enable: true
+      enable: false

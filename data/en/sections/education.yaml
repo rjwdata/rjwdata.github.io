@@ -15,7 +15,7 @@ degrees:
   timeframe: January 2021 - August 2023
   institution:
     name: University of California, Berkeley
-    url: "#"
+    url: "https://www.ischool.berkeley.edu/programs/mids"
   grade: #(optional)
     scale: CGPA
     achieved: 3.777
@@ -64,28 +64,11 @@ degrees:
   timeframe: 1999-2004
   institution:
     name: The University of Iowa
-    url: "#"
+    url: "https://uiowa.edu/"
   grade: #(optional)
     scale: CGPA
     achieved: 2.97
     outOf: 4
-  takenCourses: #(optional)
-    # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
-    showGrades: false
-    collapseAfter: 3
-    courses:
-    - name: Data Structures and Algorithm
-      achieved: 3.75
-      outOf: 4
-    - name: Network Security
-      achieved: 3.80
-      outOf: 4
-    - name: Operating System
-      achieved: 3.5
-      outOf: 4
-    - name: Artificial Intelligent
-      achieved: 3.75
-      outOf: 4
   #publications: #(optional)
   #- title: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
   #  url: "#"
@@ -96,12 +79,11 @@ degrees:
   #- Vestibulum consectetur lorem justo, at laoreet lorem feugiat et.
   #- Duis sed massa feugiat, ornare justo et, aliquam est.
   #- Pellentesque ut fringilla magna.
-- name: Cardinal Stritch University
+- name: Master of Science in Educational Leadership
   icon: fa-university
   timeframe: 2008-2009
   institution:
-    name: Masters of Science in Education Leadership
-    url: "#"
+    name: Cardinal Stritch University
   grade: #(optional)
     scale: GPA
     achieved: 4.0
