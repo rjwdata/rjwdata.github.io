@@ -7,7 +7,7 @@ section:
   template: sections/about.html
 
 # your designation
-designation: Analytics Advisor / Data Scientist
+designation: Senior Data Analytics Engineer
 # your company information
 company:
   name: Frontline Education
@@ -18,7 +18,7 @@ company:
 # resume: "files/resume.pdf"
 
 # a summary about you
-summary: 'Experienced data analyst with advanced skills in machine learning, program evaluation, and program management. A lifelong learner who is passionate about all things data, an alumnus of the Strategic Data Project Fellowship at the Center for Education Policy Research at Harvard University, and a graduate of UC Berkeley''s Master of Information and Data Science (MIDS) program, completed in August 2023. My experiences have equipped me with the tools necessary to address the big data needs of the future.'
+summary: 'Senior data analytics engineer on the Data Platform team at Frontline Education, helping build a multi-tenant K-12 data platform on Snowflake, AWS and Kafka. I lead platform evaluations, architecture and data governance, and the data security decisions that protect student and staff data under FERPA and HIPAA. Before moving into platform engineering, I spent seven years as an Analytics Advisor at Frontline and a decade leading data and assessment for Wisconsin school districts. I hold a Master of Information and Data Science from UC Berkeley (August 2023) and am an alumnus of the Strategic Data Project Fellowship at the Center for Education Policy Research at Harvard University.'
 
 # your social links
 # give as many as you want. use font-awesome for the icons.

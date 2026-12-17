@@ -17,8 +17,19 @@ experiences:
     # company overview
     overview: Solutions for K-12 human capital, business operations, and student management.
   positions:
+  - designation: Senior Data Analytics Engineer, Data Platform
+    start: Jul 2026
+    # don't provide end date if you are currently working there. It will be replaced by "Present"
+    responsibilities:
+    - Led the technical evaluation for a new multi-tenant K-12 data platform, scoring Snowflake, Databricks and AWS on a weighted rubric across ingestion, storage, compute, security and cost; Snowflake was selected
+    - Drove the tenant data encryption decision, scoring 5 key-management options on tenant isolation, offboarding and operating cost, and mapping FERPA, HIPAA and PII obligations
+    - Defined the platform architecture and governance model, including architecture decision records, a data mesh reference design and a delivery roadmap
+    - Designed a 5-tier data classification scheme and a runbook for landing Kafka topics in S3 and Snowflake, protected by tag-based masking policies
+    - Built a synthetic event generator (Python, Streamlit, Confluent Cloud) that removed the dependency on producer teams for test data
+
   - designation: Analytics Advisor
     start: Aug 2019
+    end: Jul 2026
     # don't provide end date if you are currently working there. It will be replaced by "Present"
     # end: Dec 2020
     # give some points about what was your responsibilities at the company.

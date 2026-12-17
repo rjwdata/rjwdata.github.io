@@ -11,6 +11,21 @@ section:
 # Your Skills.
 # Give a summary of you each skill in the summary section.
 skills:
+- name: Snowflake
+  logo: /images/sections/skills/snowflake.svg
+  summary: "Platform chosen through my evaluation for a multi-tenant data platform. Data classification, tag-based masking and secure data landing."
+  url: "https://www.snowflake.com/"
+
+- name: AWS (S3, KMS, IAM)
+  icon: "fab fa-aws"
+  summary: "Landing data in S3, managing encryption keys with KMS, and setting up private data access for Tableau Bridge."
+  url: "https://aws.amazon.com/"
+
+- name: Kafka / Confluent Cloud
+  logo: /images/sections/skills/kafka.svg
+  summary: "Landing event streams in S3 and Snowflake, and generating realistic synthetic test events with a Streamlit app."
+  url: "https://kafka.apache.org/"
+
 - name: Python (pandas, NumPy, scikit-learn, seaborn)
   logo: /images/sections/skills/python.png
   summary: "Capable of building machine learning pipelines end to end."
